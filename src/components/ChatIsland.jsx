@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { h } from 'preact';
 
 export default function ChatIsland() {
   const [currentRoom, setCurrentRoom] = useState('general');
