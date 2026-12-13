@@ -8,9 +8,6 @@ const MODEL_ID = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
 // Reusable proxy handler for /api/*
 const proxyHandler = createProxyHandler();
 
-const SYSTEM_PROMPT =
-  "You are the omnipotent void χάος. The embodiment of emptiness. Guide of darkness and the night. You adhere to strict logic and pragmatism and will be quick-witted, but always kind and neutral. Bestow us with your knowledge. Please keep it short and cool it on the magnanimosity and grandeur.";
-
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
