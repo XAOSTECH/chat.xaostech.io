@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import cloudflare from '@astrojs/cloudflare';
+import preact from '@astrojs/preact';
 
 export default defineConfig({
   output: 'server',
@@ -8,7 +9,7 @@ export default defineConfig({
     prerenderEnvironment: 'node',
     imageService: 'compile',
   }),
-  integrations: [],
+  integrations: [preact()],
   // CSP is emitted from src/middleware.ts (single source of truth).
   // See shared/types/security.ts for why Astro's security.csp was removed.
 });
