@@ -7,6 +7,7 @@ export default defineConfig({
     compatibilityFlags: ['nodejs_compat', 'disable_nodejs_process_v2'],
     domains: ['chat.xaostech.io'],
     env: {
+      SESSIONS_KV: bindings.kv({ id: process.env.KV_SESSIONS_ID }),
       AI: bindings.ai(),
       ENABLE_WEBSOCKET: bindings.text('true'),
     },
